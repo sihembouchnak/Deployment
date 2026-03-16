@@ -1,0 +1,15 @@
+{
+  "name": "mern-azure-dashboard",
+  "version": "1.0.0",
+  "description": "MERN Dashboard for Azure Deployment Checkpoint",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run server:dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build && cp -r build ../server/public || xcopy /E /I build ..\\server\\public",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
